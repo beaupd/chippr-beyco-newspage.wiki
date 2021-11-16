@@ -10,4 +10,5 @@ Dan ga je naar een andere pagina wat de pagina is van dit specifieke artikel.<br
 Nee, Beyco heeft wel een tekort aan animaties dus het zou leuk zijn als er nieuwe interactieve elementen zouden kunnen worden gemaakt in de vorm van geanimeerde elementen.<br>
 **- Is er voor de development workflow een bepaalde manier waarop de content wordt geleverd? Een api? Of zijn de artikelen static?**<br>
 Niet dat ik weet, waarschijnlijk is het gewoon static.<br>
-![Debriefing pdf file](assets/Debriefing_Beyco_nieuws.pdf)
+<object data="blob/assets/Debriefing_Beyco_nieuws.pdf" type="application/pdf" width="100%"> 
+</object>
