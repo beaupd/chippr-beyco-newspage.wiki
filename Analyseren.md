@@ -1,0 +1,1 @@
+Wij werken volgens de dev lifecycle dus voordat we zijn begonnen met het designen van een nieuwspagina hebben we eerst het een ander geanalyseert. Zo hebben we een styletile gemaakt van de beyco website. ![De styletile die wij hebben gemaakt op basis van de beyco web pagina](https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/StyleTile.svg)
