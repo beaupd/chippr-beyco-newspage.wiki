@@ -10,5 +10,5 @@ Dan ga je naar een andere pagina wat de pagina is van dit specifieke artikel.<br
 Nee, Beyco heeft wel een tekort aan animaties dus het zou leuk zijn als er nieuwe interactieve elementen zouden kunnen worden gemaakt in de vorm van geanimeerde elementen.<br>
 **- Is er voor de development workflow een bepaalde manier waarop de content wordt geleverd? Een api? Of zijn de artikelen static?**<br>
 Niet dat ik weet, waarschijnlijk is het gewoon static.<br>
-![Eerste pagina debriefing pdf](assets/Debriefing_Beyco_nieuws-1.jpg)
-![Eerste pagina debriefing pdf](assets/Debriefing_Beyco_nieuws-2.jpg)
+![Eerste pagina debriefing pdf](https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/Debriefing_Beyco_nieuws-1.jpg)
+![Eerste pagina debriefing pdf](https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/Debriefing_Beyco_nieuws-2.jpg)
