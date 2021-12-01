@@ -1,0 +1,2 @@
+## Build & Deploy
+Om gebruik van Github Pages te maken hadden we een aantal extensies nodig en een paar aparte handelingen die nogal ingewikkeld lagen maar wel gelukt zijn daarom staat het project nu online. Eerst het project builden naar een geoptimaliseerd react project daarna met een deploy command de CNAME kloppend maken samen met de GH-pages extensie.
