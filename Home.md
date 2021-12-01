@@ -13,5 +13,5 @@
 
 * [🖥 Code](https://github.com/beaupd/chippr-beyco-newspage)
 * [⚠️ Issues](https://github.com/beaupd/chippr-beyco-newspage/issues)
-* [🔮 Project board](test)
+* [🔮 Project board](https://github.com/beaupd/chippr-beyco-newspage/projects/1)
 * [🌐 Live site](https://beyconewsbnb.student.fdnd.nl/)
