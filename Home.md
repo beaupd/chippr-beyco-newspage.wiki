@@ -2,9 +2,15 @@
 
 🗺 Vind je weg door onze wiki
 
-* 📄 Debriefing
-* 🔎 Analyseren
-* ✏️ Ontwerpen
-* 🔧 Bouwen
-* 📤 Integreren
-* 🔬 Testen
+* [📄 Debriefing](test)
+* [🔎 Analyseren](test)
+* [✏️ Ontwerpen](test)
+* [🔧 Bouwen](test)
+* [📤 Integreren](test)
+* [🔬 Testen](test)
+
+🗺 Vind je weg door onze applicatie
+
+* [🖥 Code](test)
+* [⚠️ Issues](test)
+* [🔮 Project board](test)
