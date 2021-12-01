@@ -4,7 +4,7 @@
 
 * [📄 Debriefing](https://github.com/beaupd/chippr-beyco-newspage/wiki/📄-Debriefing)
 * [🔎 Analyseren](test)
-* [✏️ Ontwerpen](test)
+* [✏️ Ontwerpen](https://github.com/beaupd/chippr-beyco-newspage/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
 * [🔧 Bouwen](test)
 * [📤 Integreren](test)
 * [🔬 Testen](test)
