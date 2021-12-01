@@ -11,7 +11,7 @@
 
 🗺 Vind je weg door onze applicatie
 
-* [🖥 Code](test)
+* [🖥 Code](https://github.com/beaupd/chippr-beyco-newspage)
 * [⚠️ Issues](test)
 * [🔮 Project board](test)
 * [🌐 Live site](https://beyconewsbnb.student.fdnd.nl/)
