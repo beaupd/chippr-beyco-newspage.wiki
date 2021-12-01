@@ -1,1 +1,5 @@
+## Opdracht
+In deze sprint gaan we werken aan een campagne pagina maken voor onze opdrachtgever; Beyco is onze opdrachtgever. Beyco wilt een artikelen pagina launchen, maar hebben hiervoor nog geen mooie "nieuws pagina". Onze opdracht is om deze nieuwspagina te designen en een artikel pagina. Het ontwerpen gaan we in Figma en adobe XD doen. We bouwen het project in React met styled-components zodat het makkelijk te integreren is met de bestaande Beyco website die hanteren namelijk ook React.
+
+## Analyse
 Wij werken volgens de dev lifecycle dus voordat we zijn begonnen met het designen van een nieuwspagina hebben we eerst het een ander geanalyseert. Zo hebben we een styletile gemaakt van de beyco website. ![De styletile die wij hebben gemaakt op basis van de beyco web pagina](https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/StyleTile.svg).<br> Ook hebben wij andere (blog) websites geanalyseert en gekeken naar coole ideeën en vormgevingen van artikelen met een search en andere voor onze nieuwspagina interessante elementen. En op basis van de analyse van de briefing zijn we begonnen met de volgende fase.
