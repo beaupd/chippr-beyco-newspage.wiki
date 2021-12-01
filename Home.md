@@ -14,3 +14,4 @@
 * [🖥 Code](test)
 * [⚠️ Issues](test)
 * [🔮 Project board](test)
+* [🌐 Live site](https://beyconewsbnb.student.fdnd.nl/)
