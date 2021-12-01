@@ -1,0 +1,2 @@
+## Testen
+Testen hebben we eigenlijk constant tussendoor gedaan met de react development server. Deze server biedt de mogelijkheid om live changes in te zien en zo snel de gecodeerde componenten te testen en te bouwen. Er waren een aantal conflicten met verschillende browsers vooral safari deed lastig met bepaalde "flex" properties, we hebben dus wel op universele werking van alle browsers getest.
