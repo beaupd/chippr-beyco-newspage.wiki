@@ -2,7 +2,7 @@
 
 🗺 Vind je weg door onze wiki
 
-* [📄 Debriefing](test)
+* [📄 Debriefing](https://github.com/beaupd/chippr-beyco-newspage/wiki/📄-Debriefing)
 * [🔎 Analyseren](test)
 * [✏️ Ontwerpen](test)
 * [🔧 Bouwen](test)
