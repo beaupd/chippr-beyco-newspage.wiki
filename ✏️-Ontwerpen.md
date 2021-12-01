@@ -12,3 +12,14 @@ Articles page design van Beau
 
 ## Schetsen van Boudewijn
 
+### Schetsen op papier
+
+<img src="https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/20211201_131536.jpg" width="500">
+
+<img src="https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/20211201_131543.jpg" width="500">
+
+### Digitale schetsen
+
+<img src="https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/Schermafbeelding%202021-12-01%20om%2013.29.15.png" width="1000">
+
+<img src="https://github.com/beaupd/chippr-beyco-newspage/blob/main/assets/Schermafbeelding%202021-12-01%20om%2013.32.35.png" width="1000">
