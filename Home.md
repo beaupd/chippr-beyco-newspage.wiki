@@ -4,7 +4,7 @@
 
 * 📄 Debriefing
 * 🔎 Analyseren
-*  Ontwerpen
-* Bouwen
-* Integreren
-* Testen
+* ✏️ Ontwerpen
+* 🔧 Bouwen
+* 📤 Integreren
+* 🔬 Testen
